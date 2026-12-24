@@ -34,9 +34,9 @@ nav a{
 
 img{
     display: block;
-    width: 320px;
-    max-width: 90%;
-    height: 220px;
+    width: 450px;
+    max-width: 95%;
+    height: 300px;
     object-fit: contain;
     margin: 15px auto;
 }
