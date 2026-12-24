@@ -57,7 +57,15 @@ table{
     width: 100%;
 }
 
-th,td{
+th{
+    background-color: #d9ead3;
     border: 1px solid black;
     padding: 10px;
 }
+
+td{
+    background-color: white;
+    border: 1px solid black;
+    padding: 10px;
+}
+
